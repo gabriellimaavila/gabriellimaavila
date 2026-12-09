@@ -14,7 +14,7 @@ I am currently a Systems Analysis and Development student, passionate about soft
 
 <br>
 
-<div><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,nodejs,express,prisma,java,spring,postgresql,git,github,docker" /></div>
+<div><img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,java,spring,html,css,react,angular,prisma,postgresql,git,github,docker" /></div>
 
 
 
